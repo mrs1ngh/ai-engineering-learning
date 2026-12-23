@@ -1,16 +1,10 @@
 # Real-World System Design
 
-This track applies HLD and LLD techniques to complete product problems. Each case study starts with requirements and constraints, then develops an architecture and follows important components into implementation-level detail.
+This track applies HLD and LLD techniques to complete product problems. Each case study starts with requirements and constraints, then develops architecture and follows important components into implementation-level detail.
 
-Possible problem areas include:
+## Available case studies
 
-- Ride-hailing and real-time location.
-- Messaging and presence.
-- Video delivery and recommendation pipelines.
-- Food delivery and dispatch.
-- Payment processing and ledger design.
-- Search, feeds, and notification systems.
-- Inventory, booking, and order management.
+1. [Multi-Tenant Notification Platform](./001-notification-platform/) — requirements, transactional outbox, asynchronous delivery, state transitions, idempotency, tenant isolation, retries, observability, and capacity exercise.
 
 ## What a case study should cover
 
@@ -23,4 +17,6 @@ Possible problem areas include:
 7. Failure scenarios, recovery, security, and observability.
 8. Alternatives, trade-offs, and unresolved questions.
 
-These are independent educational reference designs. They do not describe or claim access to the proprietary internals of any named company.
+Possible future problem areas include ride-hailing, messaging and presence, video delivery, food delivery, payment processing, search, feeds, inventory, booking, and order management.
+
+These are independent educational reference designs. They do not describe or claim access to proprietary internals of any named company.
