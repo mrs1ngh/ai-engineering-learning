@@ -1,22 +1,28 @@
-# High-Level Design (HLD)
+# System Design: Architecture and Operations
 
-High-Level Design explains the shape of a system before implementation details take over. It connects requirements and constraints to system boundaries, major components, data stores, communication paths, and operational properties.
+This material develops the ability to reason about a system before and after implementation. “HLD” is one useful label for system-level decisions, but the work is not limited to drawing architecture diagrams.
 
-This track covers:
+Learn to move from an unclear problem to explicit requirements, boundaries, contracts, data flows, capacity assumptions, failure behavior, security controls and operational objectives. Then revisit those decisions as the system is implemented and operated.
 
-- Turning product requirements into functional and quality requirements.
-- Defining scope, system boundaries, dependencies, and ownership.
-- Choosing architectural styles and decomposing responsibilities.
-- Modeling read/write paths, APIs, events, and data movement.
-- Estimating traffic, storage, bandwidth, and growth.
-- Reasoning about consistency, availability, latency, and durability.
-- Designing for failure, security, observability, and recovery.
-- Recording decisions and explaining alternatives.
+## Core capabilities
 
-## Lessons
+- Discover requirements, constraints, users and system boundaries.
+- Express quality attributes as measurable scenarios and objectives.
+- Choose domain boundaries and architecture styles without premature service splitting.
+- Design APIs, events, storage, data ownership and lifecycle.
+- Estimate traffic, storage, throughput, latency and recovery capacity.
+- Reason about consistency, distributed transactions, queues and concurrency.
+- Design caching, partitioning, replication, CDN and search.
+- Plan reliability, security, observability, incident response and recovery.
+- Record decisions, alternatives, risks and triggers for revisiting them.
 
-1. [From Requirements to Architecture](./001-thinking-like-a-system-architect/) — a worked introduction using a URL-shortening service.\n2. [Turning Requirements into Measurable Quality Attributes](./002-requirements-and-quality-attributes/) — translating stakeholder expectations into scenarios, measurable objectives, workload assumptions, and architecture decisions.
+## Lessons currently available
 
-## How to read this track
+1. [From Requirements to Architecture](./001-thinking-like-a-system-architect/) — first-pass reasoning using an illustrative URL-shortening system.
+2. [Turning Requirements into Measurable Quality Attributes](./002-requirements-and-quality-attributes/) — scenario-based requirements, objectives, workload assumptions and architecture consequences.
 
-Start with the problem and constraints. Do not begin by selecting a database, queue, or cloud service. A useful HLD explains why each major component exists and what would change if an assumption changed.
+## How this connects to the rest of the curriculum
+
+Use these guides alongside [learning paths](../PATHS/README.md), [LLD](../LLD/), and [end-to-end system case studies](../Real-World-System-Design/). Every substantial project should connect product requirements to component contracts and operational behavior.
+
+The next lessons should deepen architecture styles, data and messaging, distributed transactions, caching, storage, scaling, reliability and security through worked systems—not isolated glossary pages.
