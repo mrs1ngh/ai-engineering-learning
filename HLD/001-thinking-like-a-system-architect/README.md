@@ -102,7 +102,6 @@ Consider timeouts, bounded retries with jitter, cache-miss storms, observability
 
 **The test:** if the diagram disappeared, could you still explain why the system is shaped this way? If not, the design reasoning is not finished.
 
-## Downloads
-- [Detailed PDF guide](./guide.pdf)
-- [Visual teaching slides](./visual-slides.pdf)
-- [Sources and credits](./SOURCES.md)
+## Sources and credits
+
+See [SOURCES.md](./SOURCES.md) for the references and attribution used in this lesson.
