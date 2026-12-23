@@ -1,71 +1,72 @@
 # Learning Paths
 
-The curriculum is organized around engineering outcomes rather than traditional subject silos. Learners move from building software, to designing systems, to delivering complete products, then specialize in AI engineering or forward-deployed work.
+This repository is a guided study mine. Follow the paths to understand what to learn, in what order, why each subject matters, and how it contributes to a professional capability. Lessons prioritize explanation and reasoning over runnable projects.
 
-## Start here: shared foundation
+## Start with the shared foundation
 
-[Lesson 001 — Build a Reliable API, Not Just an Endpoint](./00-shared-foundations/001-build-a-reliable-api.md) teaches API contracts, persistence, authorization, idempotency, tests, and operations. It is the common practical starting point for every path.
-
-## Reference resources
-
-See [Reference Resources](./REFERENCE-RESOURCES.md) for credited playlists and primary documentation. External resources are starting points; lessons here are independently written and expanded with practical engineering work.
+[Lesson 001 — Build a Reliable API, Not Just an Endpoint](./00-shared-foundations/001-build-a-reliable-api.md) introduces API contracts, persistence, authorization, idempotency, testing concepts, and operational reasoning.
 
 ## Path A — Software engineer to AI engineer
 
-[Detailed guide](./software-engineer-to-ai-engineer.md)
+[Detailed transition guide](./software-engineer-to-ai-engineer.md)
 
-1. Audit backend and software-engineering foundations.
-2. Learn model APIs, tokens, context windows, structured outputs, streaming, and model limitations.
-3. Build ingestion, embeddings, retrieval, and RAG with measurable retrieval quality.
-4. Learn evaluation and regression testing before complex agent behavior.
-5. Build bounded workflows, tool calling, state, and agents where justified.
-6. Add permissions, safety, human approval, tracing, and cost/latency budgets.
-7. Deploy and operate a complete AI application.
+Study in this order:
+1. Software engineering foundations: programming, APIs, databases, networking, testing, security, and operations.
+2. Model fundamentals: tokens, context windows, inference, model behavior, structured outputs, and limitations.
+3. Context engineering: instructions, context selection, provenance, and untrusted input.
+4. Retrieval and RAG: ingestion, chunking, embeddings, lexical/vector/hybrid search, reranking, and access control.
+5. Evaluation: datasets, metrics, graders, human review, regression, and failure analysis.
+6. Workflows and agents: orchestration, tool contracts, state, memory, budgets, and stop conditions.
+7. Production AI engineering: privacy, safety, security, tracing, latency, cost, deployment, and operations.
+
+First lesson: [Model APIs, Structured Outputs, and Trust Boundaries](../AI-and-Engineering/001-model-apis-and-structured-output/).
 
 ## Path B — Software engineer to forward deployed engineer
 
-[Detailed guide](./forward-deployed-engineer.md)
+[Detailed transition guide](./forward-deployed-engineer.md)
 
-1. Become effective at debugging unfamiliar systems and integrating APIs.
-2. Learn customer discovery and current-state process mapping.
-3. Translate ambiguous workflows into measurable acceptance criteria.
-4. Build secure integrations with identity, data, and business systems.
-5. Prototype, evaluate, shadow, pilot, deploy, and support solutions.
-6. Train users, document operations, and transfer ownership.
-7. Turn repeated customer-specific work into reusable product capabilities.
+Study in this order:
+1. Software foundations and debugging unfamiliar systems.
+2. Customer discovery, stakeholder interviews, and process observation.
+3. Current-state workflow mapping, bottleneck analysis, and baseline measurement.
+4. Requirements, acceptance criteria, and risk-based automation boundaries.
+5. Enterprise integration: identity, APIs, webhooks, data pipelines, and permissions.
+6. Evaluation, prototyping, shadow mode, pilot, rollout, rollback, and support.
+7. Enablement, handover, communication, and measurable customer outcomes.
 
-**First FDE lesson:** [Discover, Map, and Qualify a Customer Workflow](./forward-deployed-engineer/001-discover-map-and-qualify-a-workflow.md).
+First lesson: [Discover, Map, and Qualify a Customer Workflow](./forward-deployed-engineer/001-discover-map-and-qualify-a-workflow.md).
 
 ## Path C — AI-native software engineering
 
 [Detailed guide](./ai-native-software-engineering.md)
 
-1. Use AI to understand unfamiliar repositories and existing behavior.
-2. Delegate bounded changes with context, constraints, and acceptance criteria.
-3. Use AI for tests, refactors, debugging, and documentation while verifying results.
-4. Apply threat modeling, dependency review, secret handling, and data boundaries.
-5. Give coding agents scoped permissions, budgets, logs, and approval gates.
-6. Measure quality and cycle time rather than assuming AI improves them.
+Study in this order:
+1. Understand repositories, architecture, tests, and existing behavior.
+2. Write clear specifications and bounded tasks for AI assistance.
+3. Use AI to reason about code, tests, debugging, refactoring, and documentation.
+4. Verify generated changes with source review and independent evidence.
+5. Understand coding-agent permissions, isolation, secrets, and security.
+6. Measure quality, rework, and review burden rather than assuming productivity gains.
 
-## System design runs through every path
+First lesson: [Map a Repository Before Delegating Work](./ai-native-software-engineering/001-repository-mapping-and-bounded-delegation.md).
 
-HLD asks which responsibilities, boundaries, data flows, and operational properties a system needs. LLD asks which contracts, types, state transitions, algorithms, and interactions implement those responsibilities.
+## System design throughout the paths
 
-The [notification platform case study](../Real-World-System-Design/001-notification-platform/) connects both lenses in one complete system.
+- **HLD** explains system responsibilities, boundaries, data flows, quality attributes, capacity, reliability, and operational properties.
+- **LLD** explains domain models, contracts, state transitions, algorithms, concurrency, and component interactions.
 
-## Project ladder
+The [Multi-Tenant Notification Platform](../Real-World-System-Design/001-notification-platform/) is a guided reference case study connecting both levels. It is a teaching example, not a runnable project.
 
-| Stage | Project | Evidence |
-|---|---|---|
-| Software foundations | Authenticated API | Contract, schema, migrations, tests, logs |
-| Reliability | Background job processor | Retry policy, idempotency, dead-letter handling, metrics |
-| System design | Notification or booking service | Architecture, capacity model, failure analysis, ADRs |
-| AI application | Grounded knowledge assistant | Ingestion, retrieval and answer evaluations, traces |
-| Agentic workflow | Human-approved operations assistant | Tool schemas, permissions, budgets, trajectory tests |
-| FDE capstone | Customer workflow integration | Discovery brief, integration, acceptance report, runbook, training |
+## How to progress
 
-A project is not complete because a demo worked once. Another engineer should be able to run it, understand its boundaries, verify behavior, and operate it safely.
+For each topic, aim to:
+- Explain the problem and key concepts without relying on memorized definitions.
+- Reconstruct the diagrams and explain the relationships.
+- Work through examples and calculations independently.
+- Compare at least two plausible approaches and state when each is appropriate.
+- Identify failure modes, security boundaries, and operational consequences.
+- Answer the lesson's knowledge checks and explain where your understanding is uncertain.
 
-## Progress checks
+## Reference resources
 
-For each stage, explain the problem and constraints, implement the smallest correct version, test failures, reason about load and abuse, debug with evidence, and describe how AI-generated contributions were verified. Skip material you can demonstrate—not the practical evidence.
+See [Reference Resources](./REFERENCE-RESOURCES.md) for credited playlists and primary documentation. External resources are starting points; lessons here provide independently written explanations and guided study.
