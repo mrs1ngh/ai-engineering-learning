@@ -1,0 +1,40 @@
+name: Content correction or clarification
+description: Report a factual error, unclear explanation, broken link, or missing credit
+title: "[Correction]: "
+labels: ["content", "needs-triage"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Lesson or file
+      description: Link the exact page and, if possible, heading.
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Type of issue
+      options:
+        - Factual or technical error
+        - Unclear or incomplete explanation
+        - Missing prerequisite or context
+        - Diagram or example issue
+        - Missing or incorrect source credit
+        - Broken link or formatting
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should be corrected?
+      description: Quote only the minimum text needed and explain the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or suggested correction
+      description: Provide reasoning and direct source links where possible.
+    validations:
+      required: true
