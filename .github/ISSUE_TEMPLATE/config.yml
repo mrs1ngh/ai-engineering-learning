@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the Contributor Guide
+    url: https://github.com/mrs1ngh/ai-engineering-learning/blob/main/CONTRIBUTING.md
+    about: Learn how to propose, write, credit, and submit educational content.
+  - name: Read the Lesson Style Guide
+    url: https://github.com/mrs1ngh/ai-engineering-learning/blob/main/STYLE_GUIDE.md
+    about: Follow the repository's teaching and quality standards.
