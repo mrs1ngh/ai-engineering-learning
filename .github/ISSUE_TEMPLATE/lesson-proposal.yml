@@ -1,0 +1,66 @@
+name: Lesson or topic proposal
+description: Propose a new lesson or a meaningful addition to the learning path
+title: "[Lesson proposal]: "
+labels: ["content", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the learning paths and search existing lessons before proposing a new topic. This repository currently focuses on teaching and explanation, not runnable projects.
+  - type: input
+    id: topic
+    attributes:
+      label: Proposed topic
+      description: Give the topic a clear, specific name.
+      placeholder: "Example: Understanding database transaction isolation"
+    validations:
+      required: true
+  - type: dropdown
+    id: track
+    attributes:
+      label: Best-fit track
+      options:
+        - Shared foundations / learning paths
+        - HLD / system design
+        - LLD / implementation reasoning
+        - AI and engineering
+        - Forward deployed engineering
+        - Real-world system design
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: learning_gap
+    attributes:
+      label: What learning gap does this fill?
+      description: Explain what readers currently cannot learn from the repository.
+    validations:
+      required: true
+  - type: textarea
+    id: prerequisites
+    attributes:
+      label: Prerequisites and place in the sequence
+      description: What should a learner study before this, and what should come next?
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: Suggested teaching outline
+      description: List concepts, examples, diagrams, trade-offs, and knowledge checks.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Suggested references and credits
+      description: Link primary sources, original authors, standards, or official documentation.
+    validations:
+      required: true
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Existing coverage checked
+      description: Link related lessons and explain why this is not a duplicate.
+    validations:
+      required: true
