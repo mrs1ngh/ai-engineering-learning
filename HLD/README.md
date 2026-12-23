@@ -15,7 +15,7 @@ This track covers:
 
 ## Lessons
 
-1. [From Requirements to Architecture](./001-thinking-like-a-system-architect/) — a worked introduction using a URL-shortening service.
+1. [From Requirements to Architecture](./001-thinking-like-a-system-architect/) — a worked introduction using a URL-shortening service.\n2. [Turning Requirements into Measurable Quality Attributes](./002-requirements-and-quality-attributes/) — translating stakeholder expectations into scenarios, measurable objectives, workload assumptions, and architecture decisions.
 
 ## How to read this track
 
