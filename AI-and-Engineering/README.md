@@ -2,12 +2,16 @@
 
 This track treats AI as an engineering discipline: models are only one part of a system that must be evaluated, integrated, secured, observed, and maintained.
 
-Topics include:
+## Start here
+
+1. [Model APIs, Structured Outputs, and Trust Boundaries](./001-model-apis-and-structured-output/) — integrate model calls behind a validated application contract; handle uncertainty, provider failures, context boundaries, and evaluation.
+
+## Core curriculum
 
 - Model capabilities, limitations, and selection.
 - Tokens, context windows, embeddings, and vector representations.
 - Inference, latency, throughput, batching, caching, and serving.
-- Prompt design and structured outputs.
+- Prompt and context engineering; structured outputs.
 - Retrieval-augmented generation (RAG), indexing, chunking, and retrieval evaluation.
 - Tool use, agents, orchestration, and workflow design.
 - Evaluation datasets, metrics, human review, and regression testing.
