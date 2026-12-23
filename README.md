@@ -6,6 +6,10 @@ This repository is for engineers who want more than interview topics or framewor
 
 You do not need to become a machine-learning researcher to become an AI engineer. You do need strong software fundamentals, an understanding of model behavior and limitations, and the ability to evaluate and operate the complete system.
 
+## Start learning
+
+If you are new to the material, begin with [Build a Reliable API, Not Just an Endpoint](./PATHS/00-shared-foundations/001-build-a-reliable-api.md). Then choose a specialization from the paths below. The [learning-path index](./PATHS/README.md) shows the sequence and first practical lessons.
+
 ## Choose a learning path
 
 | Path | Intended outcome | Start here |
