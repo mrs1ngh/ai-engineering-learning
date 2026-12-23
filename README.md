@@ -1,69 +1,64 @@
 # AI Engineering Learning
 
-A technical reading library for software engineers and AI engineers.
+A practical engineering curriculum for building, shipping, and operating software in the AI era.
 
-This repository is organized around the work engineers actually do: understand a problem, define constraints, design a system, reason about its components, implement it, and operate it reliably. It covers classical software and distributed systems alongside modern AI engineering.
+This repository is for engineers who want more than interview topics or framework tutorials. It is organized as a progression of capabilities: understand software deeply, design systems that survive real workloads, use AI tools effectively while preserving engineering judgment, build AI-powered products, and deliver those products in real customer environments.
 
-The material is written as standalone lessons. You can read in sequence or use the repository as a reference when working through a specific design problem.
+You do not need to become a machine-learning researcher to become an AI engineer. You do need strong software fundamentals, an understanding of model behavior and limitations, and the ability to evaluate and operate the complete system.
 
-## Learning paths
+## Choose a learning path
 
-| Track | What it covers |
+| Path | Intended outcome | Start here |
+|---|---|---|
+| Software engineer → AI engineer | Extend software skills into production AI application engineering | [Transition path](./PATHS/software-engineer-to-ai-engineer.md) |
+| Software engineer → forward deployed engineer | Discover customer problems, integrate systems, deploy solutions, and own outcomes | [FDE path](./PATHS/forward-deployed-engineer.md) |
+| AI-native software engineering | Use coding agents without surrendering correctness, security, or maintainability | [AI-native engineering](./PATHS/ai-native-software-engineering.md) |
+| Systems and architecture | Reason from requirements through implementation, scale, reliability, and operations | [Curriculum map](./PATHS/README.md) |
+
+These paths share a common foundation. They are not mutually exclusive job titles or promises of employment. Roles vary by organization; use the paths to build demonstrable capabilities.
+
+## The curriculum is capability-first
+
+1. **Build software well.** Programming, data structures, databases, APIs, testing, Git, Linux, networking, debugging, and maintainable code.
+2. **Reason about systems.** Requirements, interfaces, data models, architecture, concurrency, distributed systems, security, reliability, observability, and cost.
+3. **Work effectively with AI.** AI-assisted development, code review, test generation, repository understanding, context management, tool use, and verification.
+4. **Build AI-powered applications.** Model APIs, structured outputs, retrieval, embeddings, RAG, workflows, agents, evaluation, safety, and human oversight.
+5. **Ship and operate.** Cloud deployment, CI/CD, telemetry, incident response, performance, governance, customer integration, and measurable outcomes.
+6. **Grow through projects.** Produce inspectable artifacts: code, tests, architecture decisions, evaluations, deployment instructions, runbooks, and written trade-offs.
+
+## How to use the material
+
+- Follow a path in order if you are learning the discipline for the first time.
+- If you already know a topic, use its guide as a reference and complete the practical exercise.
+- Build the projects; reading alone is not evidence of competence.
+- Keep a decision log. Explain why a design was chosen and what would make you change it.
+- Use AI tools as collaborators, not authorities. Verify code, tests, sources, security assumptions, and runtime behavior.
+- Revisit lessons as tools and practices evolve. Separate stable engineering principles from version-specific implementation details.
+
+## Repository map
+
+| Directory | Purpose |
 |---|---|
-| [High-Level Design (HLD)](./HLD/) | Requirements, boundaries, architecture, data flow, capacity, reliability, security, and system-level trade-offs. |
-| [Low-Level Design (LLD)](./LLD/) | Interfaces, object and data models, component responsibilities, algorithms, concurrency, error handling, and tests. |
-| [Real-World System Design](./Real-World-System-Design/) | End-to-end design exercises for systems such as ride-hailing, messaging, video, commerce, and payments. |
-| [AI and Engineering](./AI-and-Engineering/) | Model behavior, inference, retrieval, evaluation, agents, orchestration, deployment, and production operations. |
+| [PATHS](./PATHS/) | Sequenced learning journeys and career transitions |
+| [HLD](./HLD/) | System boundaries, architecture, quality attributes, scale, and reliability |
+| [LLD](./LLD/) | Code-level modeling, interfaces, patterns, concurrency, and testing |
+| [Real-World-System-Design](./Real-World-System-Design/) | End-to-end reference designs and project case studies |
+| [AI-and-Engineering](./AI-and-Engineering/) | AI application engineering, model integration, evaluation, and operations |
 
-## Where to start
+HLD and LLD are lenses used throughout the paths—not isolated academic silos that must be completed before building anything.
 
-- New to architecture? Start with [HLD: From Requirements to Architecture](./HLD/001-thinking-like-a-system-architect/).
-- Want to move from architecture to implementation? Read the HLD and LLD tracks together.
-- Prefer learning through a complete product problem? Browse [Real-World System Design](./Real-World-System-Design/).
-- Working on AI-powered applications? Start in [AI and Engineering](./AI-and-Engineering/).
+## What a complete guide should deliver
 
-## What a lesson should contain
+A substantial guide should help a reader do something they could not do confidently before. Depending on the topic, it should include the problem, users, constraints, explicit assumptions, first-principles explanation, worked design or implementation, diagrams and code where useful, alternatives and failure modes, security implications, tests or evaluation criteria, operational signals, exercises, and direct source links.
 
-A lesson should teach a coherent subject, not just list terminology. Depending on the topic, expect:
+## Editorial standards
 
-- A clear problem statement, scope, and prerequisites.
-- Concepts explained from first principles, with precise terminology.
-- Diagrams that clarify boundaries, interactions, and data flow.
-- Worked examples, calculations, and implementation sketches.
-- Alternatives, trade-offs, failure modes, and operational considerations.
-- Exercises or review questions that help test understanding.
-- References to original documentation, research, and other source material.
+Accuracy matters more than publishing frequency. We distinguish facts from assumptions, vendor claims from independently verified results, and educational reference designs from proprietary implementations. We do not invent personal experience, production deployments, benchmarks, or test results. Every material external source is credited.
 
-Not every topic needs every artifact. Code, diagrams, PDFs, and exercises are included when they add real value rather than as decoration.
-
-## Editorial and technical standards
-
-- **Accuracy over novelty.** Claims should be supported by primary documentation or credible technical references.
-- **Explicit assumptions.** Illustrative workloads, estimates, and architectures are labeled as examples, not presented as facts about a real company.
-- **Clear attribution.** Research, articles, repositories, diagrams, and ideas from other authors are credited with direct links.
-- **Useful depth.** Explain why a design works, where it breaks, and what alternatives cost.
-- **No invented experience.** Examples are educational unless a source explicitly establishes otherwise; the repository does not claim personal deployments, experiments, or benchmarks that were not performed.
-- **Readable engineering prose.** Avoid hype, filler, unexplained acronym lists, and diagrams that do not support the explanation.
-
-## Repository structure
-
-```text
-HLD/                         System-level architecture
-LLD/                         Component- and code-level design
-Real-World-System-Design/    Complete design exercises
-AI-and-Engineering/          Applied AI systems and operations
-```
-
-Each track has its own index. Individual lessons live in numbered directories so that references remain stable as the library grows.
-
-## Contributing and corrections
-
-Technical corrections, better references, and well-reasoned alternative designs are welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md) before opening an issue or pull request.
+See [CONTRIBUTING.md](./CONTRIBUTING.md) and [ROADMAP.md](./ROADMAP.md).
 
 ## Scope
 
-This is an independent educational resource. It is not affiliated with, endorsed by, or a source of inside information about any company whose products are used as examples. A system design exercise is a reasoned reference design, not a claim about a company's proprietary architecture.
+This is an independent educational resource. It is not affiliated with or endorsed by the companies, projects, or creators whose public materials may be referenced. Job titles and role expectations differ across organizations; career guides describe capabilities to develop, not guaranteed hiring criteria.
 
----
-
-Start with the [HLD index](./HLD/) or choose the track most relevant to the problem you are solving.
+**The goal:** help engineers take a problem from an unclear user need to a reliable, maintainable, measurable software or AI system.
