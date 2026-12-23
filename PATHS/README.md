@@ -2,6 +2,10 @@
 
 The curriculum is organized around engineering outcomes rather than traditional subject silos. Learners move from building software, to designing systems, to delivering complete products, then specialize in AI engineering or forward-deployed work.
 
+## Reference resources
+
+See [Reference Resources](./REFERENCE-RESOURCES.md) for credited playlists and primary documentation used to shape the curriculum. These resources are starting points; lessons in this repository are independently written and expanded with practical engineering work.
+
 ## Shared foundation
 
 Every path builds on programming fluency; data structures and algorithms; runtime, memory, processes and concurrency; Git and Linux; HTTP and networking; APIs and authentication; SQL, transactions and caching; queues and background work; testing; security; CI/CD; deployment; observability; and technical communication.
