@@ -1,68 +1,75 @@
 # AI Engineering Learning
 
-A practical engineering curriculum for building, shipping, and operating software in the AI era.
+A guided, in-depth study resource for engineers learning to design, understand, and build software in the AI era.
 
-This repository is for engineers who want more than interview topics or framework tutorials. It is organized as a progression of capabilities: understand software deeply, design systems that survive real workloads, use AI tools effectively while preserving engineering judgment, build AI-powered products, and deliver those products in real customer environments.
-
-You do not need to become a machine-learning researcher to become an AI engineer. You do need strong software fundamentals, an understanding of model behavior and limitations, and the ability to evaluate and operate the complete system.
+The purpose of this repository is teaching. Lessons explain concepts from first principles, connect them to real engineering decisions, use diagrams and worked examples, compare alternatives, and show how to reason about failures and trade-offs. Readers are welcome to experiment independently, but runnable projects and implementation repositories are deliberately outside the current scope.
 
 ## Start learning
 
-If you are new to the material, begin with [Build a Reliable API, Not Just an Endpoint](./PATHS/00-shared-foundations/001-build-a-reliable-api.md). Then choose a specialization from the paths below. The [learning-path index](./PATHS/README.md) shows the sequence and first practical lessons.
+Begin with the [Learning Paths](./PATHS/README.md). They explain what to study, in which order, why it matters, and how each topic connects to a role or capability.
 
-## Choose a learning path
+If you are new to backend engineering, start with [Build a Reliable API, Not Just an Endpoint](./PATHS/00-shared-foundations/001-build-a-reliable-api.md). If you already have experience, use the path guides to identify gaps and enter at the right level.
 
-| Path | Intended outcome | Start here |
-|---|---|---|
-| Software engineer → AI engineer | Extend software skills into production AI application engineering | [Transition path](./PATHS/software-engineer-to-ai-engineer.md) |
-| Software engineer → forward deployed engineer | Discover customer problems, integrate systems, deploy solutions, and own outcomes | [FDE path](./PATHS/forward-deployed-engineer.md) |
-| AI-native software engineering | Use coding agents without surrendering correctness, security, or maintainability | [AI-native engineering](./PATHS/ai-native-software-engineering.md) |
-| Systems and architecture | Reason from requirements through implementation, scale, reliability, and operations | [Curriculum map](./PATHS/README.md) |
+## Choose your journey
 
-These paths share a common foundation. They are not mutually exclusive job titles or promises of employment. Roles vary by organization; use the paths to build demonstrable capabilities.
-
-## The curriculum is capability-first
-
-1. **Build software well.** Programming, data structures, databases, APIs, testing, Git, Linux, networking, debugging, and maintainable code.
-2. **Reason about systems.** Requirements, interfaces, data models, architecture, concurrency, distributed systems, security, reliability, observability, and cost.
-3. **Work effectively with AI.** AI-assisted development, code review, test generation, repository understanding, context management, tool use, and verification.
-4. **Build AI-powered applications.** Model APIs, structured outputs, retrieval, embeddings, RAG, workflows, agents, evaluation, safety, and human oversight.
-5. **Ship and operate.** Cloud deployment, CI/CD, telemetry, incident response, performance, governance, customer integration, and measurable outcomes.
-6. **Grow through projects.** Produce inspectable artifacts: code, tests, architecture decisions, evaluations, deployment instructions, runbooks, and written trade-offs.
-
-## How to use the material
-
-- Follow a path in order if you are learning the discipline for the first time.
-- If you already know a topic, use its guide as a reference and complete the practical exercise.
-- Build the projects; reading alone is not evidence of competence.
-- Keep a decision log. Explain why a design was chosen and what would make you change it.
-- Use AI tools as collaborators, not authorities. Verify code, tests, sources, security assumptions, and runtime behavior.
-- Revisit lessons as tools and practices evolve. Separate stable engineering principles from version-specific implementation details.
-
-## Repository map
-
-| Directory | Purpose |
+| Journey | What you will learn |
 |---|---|
-| [PATHS](./PATHS/) | Sequenced learning journeys and career transitions |
-| [HLD](./HLD/) | System boundaries, architecture, quality attributes, scale, and reliability |
-| [LLD](./LLD/) | Code-level modeling, interfaces, patterns, concurrency, and testing |
-| [Real-World-System-Design](./Real-World-System-Design/) | End-to-end reference designs and project case studies |
-| [AI-and-Engineering](./AI-and-Engineering/) | AI application engineering, model integration, evaluation, and operations |
+| [Software engineer → AI engineer](./PATHS/software-engineer-to-ai-engineer.md) | Extend software fundamentals into model APIs, context, retrieval, evaluation, workflows, agents, and production AI systems. |
+| [Software engineer → Forward Deployed Engineer](./PATHS/forward-deployed-engineer.md) | Discover customer problems, map workflows, integrate enterprise systems, deliver safely, and measure outcomes. |
+| [AI-native software engineering](./PATHS/ai-native-software-engineering.md) | Use coding assistants and agents effectively while retaining engineering judgment, security, and verification. |
+| [Shared foundations and systems](./PATHS/README.md) | Build the software, architecture, implementation, reliability, and operational knowledge that supports every path. |
 
-HLD and LLD are lenses used throughout the paths—not isolated academic silos that must be completed before building anything.
+These are capability journeys, not promises of employment or universal definitions of job titles.
 
-## What a complete guide should deliver
+## How the curriculum teaches
 
-A substantial guide should help a reader do something they could not do confidently before. Depending on the topic, it should include the problem, users, constraints, explicit assumptions, first-principles explanation, worked design or implementation, diagrams and code where useful, alternatives and failure modes, security implications, tests or evaluation criteria, operational signals, exercises, and direct source links.
+Each substantial lesson aims to include, as appropriate:
 
-## Editorial standards
+1. **Orientation:** where the topic fits, prerequisites, learning outcomes, and why it matters.
+2. **First principles:** definitions, mental models, and the problem being solved.
+3. **Guided explanation:** a logical progression from simple concepts to advanced details.
+4. **Visual reasoning:** architecture, sequence, state, flow, comparison, or decision diagrams.
+5. **Worked examples:** step-by-step reasoning with assumptions made explicit.
+6. **Design judgment:** alternatives, trade-offs, constraints, and when not to use an approach.
+7. **Failure and safety:** edge cases, concurrency, security, privacy, reliability, and operational concerns.
+8. **Knowledge checks:** questions, thought exercises, scenarios, and ways to assess understanding.
+9. **References and credits:** direct links to original sources and clear attribution.
 
-Accuracy matters more than publishing frequency. We distinguish facts from assumptions, vendor claims from independently verified results, and educational reference designs from proprietary implementations. We do not invent personal experience, production deployments, benchmarks, or test results. Every material external source is credited.
+Not every topic needs code. When code clarifies an idea, examples may be included, but the repository does not currently promise runnable projects, complete applications, or executable labs. Any pseudocode is labeled as such.
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md) and [ROADMAP.md](./ROADMAP.md).
+## Curriculum map
+
+| Directory | What it teaches |
+|---|---|
+| [PATHS](./PATHS/) | Sequenced study journeys and career transitions |
+| [HLD](./HLD/) | Requirements, architecture, system boundaries, scale, and reliability |
+| [LLD](./LLD/) | Domain models, contracts, interfaces, state, concurrency, and implementation reasoning |
+| [Real-World-System-Design](./Real-World-System-Design/) | Deep, illustrative end-to-end system design case studies |
+| [AI-and-Engineering](./AI-and-Engineering/) | Model integration, context, RAG, agents, evaluation, safety, and AI operations |
+
+HLD and LLD are design lenses used throughout the learning paths, not disconnected academic silos.
+
+## How to study
+
+- Follow a path in sequence when the subject is new to you.
+- Read prerequisites when a lesson assumes knowledge you do not yet have.
+- Pause at diagrams and try to explain each component and interaction in your own words.
+- Work through calculations yourself and vary the assumptions to see how conclusions change.
+- Answer the knowledge checks without looking at the explanation.
+- Keep personal notes of concepts, trade-offs, and questions.
+- Try your own implementations separately if that helps you learn; they are optional and are not required to follow this curriculum.
+- Revisit references and version-sensitive topics as tools and standards evolve.
+
+## Accuracy and editorial principles
+
+We prioritize depth and correctness over page count. We distinguish established facts from assumptions, illustrative examples, and opinions. We do not invent production experience, customer results, benchmarks, or test outcomes. Material from other creators is credited with direct links; lessons are independently written and do not reproduce substantial copyrighted text or diagrams.
+
+## Contributing
+
+New contributors are welcome. Start with the [Contributor Guide](./CONTRIBUTING.md), which explains how to choose a topic, write or improve a lesson, cite sources, check links, and submit a pull request. The [Lesson Style Guide](./STYLE_GUIDE.md) provides the teaching structure and quality checklist.
 
 ## Scope
 
-This is an independent educational resource. It is not affiliated with or endorsed by the companies, projects, or creators whose public materials may be referenced. Job titles and role expectations differ across organizations; career guides describe capabilities to develop, not guaranteed hiring criteria.
+This is an independent educational resource, not affiliated with or endorsed by the companies, projects, or creators whose public materials may be referenced. Role expectations vary by organization; career guides describe capabilities to develop, not guaranteed hiring criteria.
 
-**The goal:** help engineers take a problem from an unclear user need to a reliable, maintainable, measurable software or AI system.
+**The goal:** help an engineer understand a subject deeply enough to explain it, reason about it, evaluate alternatives, and make sound decisions in real systems.
